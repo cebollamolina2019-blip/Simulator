@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#081321"><link rel="manifest" href="manifest.json">
+<title>Mi Torneo</title>
+<style>
+:root{--bg:#07111e;--panel:#101e30;--panel2:#14263b;--line:#263d57;--text:#edf4ff;--muted:#9aacc2;--accent:#91df72}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#0c1b2d,var(--bg));color:var(--text);font:16px -apple-system,BlinkMacSystemFont,Segoe UI,sans-serif}
+header{padding:22px 18px 14px;position:sticky;top:0;background:#091625ee;backdrop-filter:blur(12px);z-index:3;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px}.mark{width:42px;height:42px;border-radius:13px;background:var(--accent);color:#102017;display:grid;place-items:center;font-weight:900;font-size:19px}
+h1{font-size:20px;margin:0;letter-spacing:.08em}small,.muted{color:var(--muted)}header p{margin:5px 0 0;font-size:12px;color:var(--muted)}
+main{padding:16px;max-width:850px;margin:auto}.stats{display:flex;gap:9px;margin-bottom:16px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:11px;flex:1}.stat b{display:block;color:var(--accent);font-size:20px}
+.tabs{display:flex;gap:8px;overflow:auto;margin:0 0 14px}.tabs button,.btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:10px 13px;border-radius:11px;font-weight:650;white-space:nowrap}
+.tabs button.active,.btn.primary{background:var(--accent);color:#102017;border-color:var(--accent)}
+input,select{width:100%;background:#0b1929;color:var(--text);border:1px solid var(--line);border-radius:11px;padding:12px;font-size:15px;margin:5px 0 12px}
+.club{display:flex;align-items:center;gap:12px;padding:11px;background:var(--panel);border:1px solid var(--line);border-radius:14px;margin:8px 0}
+.crest{width:43px;height:43px;object-fit:contain;background:#eaf0f7;border-radius:10px;padding:4px;flex:none}.fallback{width:43px;height:43px;display:grid;place-items:center;border-radius:10px;background:#1b3550;color:#a8bfd8;font-size:22px;flex:none}
+.club label{display:flex;align-items:center;gap:10px;flex:1;min-width:0}.club input{width:19px;margin:0}.clubname{font-weight:650}.league{font-size:11px;color:var(--muted);margin-top:3px}
+.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.row>*{flex:1}.section{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;margin:13px 0}
+.match{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#0c1928;border:1px solid var(--line);padding:12px;border-radius:12px;margin:8px 0}.team{display:flex;align-items:center;gap:7px;flex:1;min-width:0;font-size:13px}.team:last-child{justify-content:flex-end;text-align:right}.team img{width:27px;height:27px;object-fit:contain;background:#eef3fa;border-radius:6px;padding:2px}.score{font-weight:900;font-size:18px;white-space:nowrap}.hidden{display:none}table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:9px 5px;border-bottom:1px solid var(--line);text-align:center}td:nth-child(2),th:nth-child(2){text-align:left}.note{font-size:12px;line-height:1.5;color:var(--muted)}
+</style></head>
+<body>
+<header><div class="brand"><div class="mark">MT</div><div><h1>MI TORNEO</h1><p>CREÁ · SIMULÁ · COMPETÍ</p></div></div></header>
+<main>
+<div class="stats"><div class="stat"><b id="clubCount">125</b><small>clubes cargados</small></div><div class="stat"><b id="savedCount">0</b><small>torneos guardados</small></div><div class="stat"><b>2026</b><small>catálogo base</small></div></div>
+<div class="tabs"><button class="active" data-tab="create">Crear torneo</button><button data-tab="saved">Mis torneos</button></div>
+<section id="create">
+<div class="section"><b>1. Datos de la competición</b>
+<input id="tname" placeholder="Nombre del torneo (ej. Copa de Campeones)">
+<div class="row"><select id="league"><option value="all">Todas las categorías</option><option>Liga Profesional</option><option>Primera Nacional</option><option>Primera B Metropolitana</option><option>Federal A / otros clubes relevados</option></select><select id="format"><option value="league">Liga (todos contra todos)</option><option value="groups">Grupos + eliminatorias (base)</option><option value="knockout">Eliminación directa (base)</option><option value="two">Ida y vuelta (base)</option><option value="apertura">Apertura / Clausura (base)</option><option value="custom">Formato personalizado (base)</option></select></div>
+</div>
+<div class="section"><div class="row"><b>2. Elegí los clubes</b><span class="muted" id="selected">0 seleccionados</span></div>
+<input id="search" placeholder="Buscar club...">
+<div class="row"><button class="btn" id="selectVisible">Seleccionar visibles</button><button class="btn" id="clear">Limpiar selección</button></div>
+<div id="clubs"></div>
+</div>
+<button class="btn primary" style="width:100%;padding:15px" id="createBtn">Crear competición</button>
+<p class="note">Los torneos se guardan en este dispositivo. La sincronización en la nube requiere una cuenta y un servicio de backend, todavía no conectado.</p>
+</section>
+<section id="saved" class="hidden"><h3>Mis torneos</h3><div id="savedList" class="muted">Todavía no guardaste torneos.</div></section>
+<section id="competition" class="hidden"><button class="btn" id="back">← Volver</button><div class="section"><h2 id="compTitle"></h2><p class="muted" id="compMeta"></p><div class="row"><button class="btn primary" id="simulate">Simular próxima fecha</button><button class="btn" id="tableBtn">Ver tabla</button></div></div><div id="matches"></div><div id="standings" class="section hidden"></div></section>
+</main>
+<script>
+let teams=[],selected=new Set(),current=null;
+const $=id=>document.getElementById(id);
+const saved=()=>JSON.parse(localStorage.getItem('miTorneo')||'[]');
+function crest(t,cls='crest'){return t.crest?`<img class="${cls}" src="${t.crest}" alt="Escudo ${t.name}" onerror="this.outerHTML='<span class=\\'fallback\\'>⚽</span>'">`:`<span class="fallback" title="Escudo pendiente de incorporar">⚽</span>`}
+function visibleTeams(){let q=$('search').value.toLowerCase(),l=$('league').value;return teams.filter(t=>(l==='all'||t.league===l)&&t.name.toLowerCase().includes(q))}
+function render(){let arr=visibleTeams();$('clubs').innerHTML=arr.map(t=>`<div class="club"><label><input type="checkbox" data-name="${t.name.replaceAll('"','&quot;')}" ${selected.has(t.name)?'checked':''}><span>${crest(t)}</span><span style="min-width:0"><span class="clubname">${t.name}</span><span class="league">${t.league}</span></span></label>${t.crestPage?`<a class="muted" style="font-size:11px" target="_blank" href="${t.crestPage}">logo</a>`:''}</div>`).join('');$('selected').textContent=selected.size+' seleccionados';$('clubCount').textContent=teams.length}
+$('clubs').addEventListener('change',e=>{if(e.target.matches('input[type=checkbox]')){e.target.checked?selected.add(e.target.dataset.name):selected.delete(e.target.dataset.name);$('selected').textContent=selected.size+' seleccionados'}});
+$('search').oninput=render;$('league').onchange=render;
+$('selectVisible').onclick=()=>{visibleTeams().forEach(t=>selected.add(t.name));render()};
+$('clear').onclick=()=>{selected.clear();render()};
+function updateSaved(){let a=saved();$('savedCount').textContent=a.length;$('savedList').innerHTML=a.length?a.map((x,i)=>`<div class="section"><b>${x.name}</b><p class="muted">${x.clubs.length} clubes · ${x.formatName}</p><button class="btn" onclick="openSaved(${i})">Abrir torneo</button></div>`).join(''):'Todavía no guardaste torneos.'}
+function buildSchedule(names){let arr=[...names];if(arr.length%2)arr.push(null);let rounds=arr.length-1,half=arr.length/2,rotation=arr.slice(1),out=[];for(let r=0;r<rounds;r++){let line=[arr[0],...rotation];let games=[];for(let i=0;i<half;i++){let a=line[i],b=line[line.length-1-i];if(a&&b)games.push({home:r%2?b:a,away:r%2?a:b,played:false})}out.push(games);rotation=[rotation[rotation.length-1],...rotation.slice(0,-1)]}return out}
+function create(){let names=[...selected],name=$('tname').value.trim()||'Mi torneo';if(names.length<2){alert('Seleccioná al menos 2 clubes.');return}current={id:Date.now(),name,clubs:names,format:$('format').value,formatName:$('format').selectedOptions[0].text,rounds:buildSchedule(names),results:[]};let a=saved();a.push(current);localStorage.setItem('miTorneo',JSON.stringify(a));openCompetition(current);updateSaved()}
+function openSaved(i){current=saved()[i];openCompetition(current)}
+function openCompetition(c){current=c;$('create').classList.add('hidden');$('saved').classList.add('hidden');$('competition').classList.remove('hidden');$('compTitle').textContent=c.name;$('compMeta').textContent=c.clubs.length+' clubes · '+c.formatName;renderMatches();renderTable()}
+function renderMatches(){let rounds=current.rounds;$('matches').innerHTML=rounds.map((r,i)=>`<div class="section"><b>Fecha ${i+1}</b>${r.map(m=>{let result=current.results.find(x=>x.home===m.home&&x.away===m.away);let h=teams.find(t=>t.name===m.home),a=teams.find(t=>t.name===m.away);return `<div class="match"><div class="team">${h?crest(h):''}<span>${m.home}</span></div><div class="score">${result?result.hg+' - '+result.ag:'vs'}</div><div class="team"><span>${m.away}</span>${a?crest(a):''}</div></div>`}).join('')}</div>`).join('')}
+function renderTable(){let stats=current.clubs.map(n=>({name:n,pj:0,gf:0,gc:0,pts:0}));current.results.forEach(m=>{let h=stats.find(x=>x.name===m.home),a=stats.find(x=>x.name===m.away);h.pj++;a.pj++;h.gf+=m.hg;h.gc+=m.ag;a.gf+=m.ag;a.gc+=m.hg;if(m.hg>m.ag)h.pts+=3;else if(m.hg<m.ag)a.pts+=3;else{h.pts++;a.pts++}});stats.sort((a,b)=>b.pts-a.pts||(b.gf-b.gc)-(a.gf-a.gc)||b.gf-a.gf);$('standings').innerHTML='<h3>Tabla de posiciones</h3><table><tr><th>#</th><th>Club</th><th>PJ</th><th>DG</th><th>Pts</th></tr>'+stats.map((s,i)=>`<tr><td>${i+1}</td><td>${s.name}</td><td>${s.pj}</td><td>${s.gf-s.gc}</td><td><b>${s.pts}</b></td></tr>`).join('')+'</table>'}
+function simulate(){let idx=current.rounds.findIndex((r,i)=>r.some(m=>!current.results.some(x=>x.home===m.home&&x.away===m.away)));if(idx<0){alert('Ya se simularon todas las fechas.');return}current.rounds[idx].forEach(m=>{if(!current.results.some(x=>x.home===m.home&&x.away===m.away)){let h=teams.find(t=>t.name===m.home),a=teams.find(t=>t.name===m.away);let strength=n=>n.includes('Boca')||n.includes('River')||n.includes('Racing')?1.1:1;let hg=Math.max(0,Math.floor(Math.random()*4*strength(m.home))),ag=Math.max(0,Math.floor(Math.random()*4*strength(m.away)));current.results.push({...m,hg,ag})}});persist();renderMatches();renderTable()}
+function persist(){let a=saved(),i=a.findIndex(x=>x.id===current.id);if(i>=0)a[i]=current;localStorage.setItem('miTorneo',JSON.stringify(a));updateSaved()}
+$('createBtn').onclick=create;$('simulate').onclick=simulate;$('tableBtn').onclick=()=> $('standings').classList.toggle('hidden');$('back').onclick=()=>{$('competition').classList.add('hidden');$('create').classList.remove('hidden')};
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('active',x===b));$('create').classList.toggle('hidden',b.dataset.tab!=='create');$('saved').classList.toggle('hidden',b.dataset.tab!=='saved');$('competition').classList.add('hidden')});
+fetch('teams.json').then(r=>r.json()).then(x=>{teams=x;render();updateSaved()});
+</script></body></html>

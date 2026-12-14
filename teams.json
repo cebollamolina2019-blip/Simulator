@@ -1,0 +1,752 @@
+[
+  {
+    "name": "Aldosivi",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Argentinos Juniors",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Atlético Tucumán",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Banfield",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Barracas Central",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Belgrano",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Boca Juniors",
+    "league": "Liga Profesional",
+    "crest": "https://assets.football-logos.cc/logos/argentina/256x256/boca-juniors.533fd0f6.png",
+    "crestPage": "https://football-logos.cc/es/argentina/boca-juniors/"
+  },
+  {
+    "name": "Huracán",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Central Córdoba (Santiago del Estero)",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Defensa y Justicia",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Deportivo Riestra",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Estudiantes de La Plata",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Gimnasia y Esgrima La Plata",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Independiente",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Independiente Rivadavia",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Instituto",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Lanús",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Newell's Old Boys",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Racing Club",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "River Plate",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Rosario Central",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "San Lorenzo",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Sarmiento",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Talleres",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Tigre",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Unión",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Vélez Sarsfield",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Estudiantes de Río Cuarto",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Platense",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Gimnasia y Esgrima (Mendoza)",
+    "league": "Liga Profesional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Almagro",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "All Boys",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Atlanta",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Colegiales",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Deportivo Madryn",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Deportivo Maipú",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Ferro Carril Oeste",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Gimnasia y Tiro",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Godoy Cruz",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Güemes (Santiago del Estero)",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Los Andes",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Patronato",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Quilmes",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Racing de Córdoba",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "San Martín (Tucumán)",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "San Martín (San Juan)",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "San Miguel",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Tristán Suárez",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Estudiantes (Buenos Aires)",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Deportivo Morón",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Gimnasia y Esgrima (Jujuy)",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Temperley",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Agropecuario",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Chaco For Ever",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Chacarita Juniors",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Defensores de Belgrano",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Nueva Chicago",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "San Telmo",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Mitre (Santiago del Estero)",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Almirante Brown",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Central Norte",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Colón",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Atlético de Rafaela",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Acassuso",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Midland",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Ciudad de Bolívar",
+    "league": "Primera Nacional",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Arsenal de Sarandí",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Talleres de Remedios de Escalada",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Defensores Unidos",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Deportivo Merlo",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Excursionistas",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Villa Dálmine",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Villa San Carlos",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Brown de Adrogué",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Deportivo Camioneros",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Sportivo Italiano",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Real Pilar",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Comunicaciones",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Deportivo Armenio",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Deportivo Laferrere",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Dock Sud",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Argentino de Merlo",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "San Martín de Burzaco",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Argentino de Quilmes",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Liniers",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Flandria",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "UAI Urquiza",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Ituzaingó",
+    "league": "Primera B Metropolitana",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Alvarado",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Boca Unidos",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Douglas Haig",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Sportivo Belgrano",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Villa Mitre",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Germinal",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Guillermo Brown",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Juventud Antoniana",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Juventud Unida Universitario",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Gimnasia y Esgrima (Concepción del Uruguay)",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Atenas de Río Cuarto",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Kimberley de Mar del Plata",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Santamarina",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Tucumán Central",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Unión de Sunchales",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Libertad de Sunchales",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Guaraní Antonio Franco",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Crucero del Norte",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Sportivo Desamparados",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Racing de Olavarría",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Rivadavia de Lincoln",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "General Paz Juniors",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Gutiérrez SC",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Sportivo Ben Hur",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Atlético Policial",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Boca Río Gallegos",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Jorge Gibson Brown",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Argentino de Monte Maíz",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Deportivo Rincón",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Gimnasia de Chivilcoy",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Olimpo",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "San Martín de Formosa",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Sarmiento de La Banda",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Costa Brava",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Defensores de Vilelas",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Defensores de Belgrano (Villa Ramallo)",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  },
+  {
+    "name": "Deportivo Argentino (Monte Maíz)",
+    "league": "Federal A / otros clubes relevados",
+    "crest": null,
+    "crestPage": "https://football-logos.cc/es/argentina/"
+  }
+]
